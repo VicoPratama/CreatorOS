@@ -1,0 +1,38 @@
+.ratecard-page {
+  padding: 0 0 4rem 0;
+}
+
+.ratecards-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 1.5rem;
+  margin-top: 1.5rem;
+}
+
+.ratecard-item {
+  position: relative;
+  border-top: 4px solid var(--accent-primary);
+}
+
+.ratecard-price {
+  font-size: 2rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin: 1rem 0 0.5rem 0;
+  font-family: var(--font-serif);
+}
+
+.ratecard-desc {
+  color: var(--text-secondary);
+  font-size: 0.95rem;
+  line-height: 1.5;
+  margin-bottom: 1.5rem;
+}
+
+.ratecard-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+  border-top: 1px solid var(--border-color);
+  padding-top: 1rem;
+}
